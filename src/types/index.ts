@@ -90,5 +90,5 @@ export const DEFAULT_SETTINGS = {
   baseXP: 10,
   weeklyBonusXP: 50,
   timezone: 'Europe/London', // UK timezone
-  timerDuration: 10, // 10 seconds for testing (normally 30 * 60)
+  timerDuration: 30 * 60, // 30 minutes (1800 seconds)
 } as const;
